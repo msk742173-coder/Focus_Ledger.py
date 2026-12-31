@@ -30,11 +30,11 @@ def show_summary():
   while True:
     print("\n1. Log a session\n2. View summary\n3. Exit")
     choice = input("Choose:").strip()
-if choice == "1":
-  add_session()
-elif choice == "2":
-  show_summary()
-elif choice == "3":
-  break
-else:
-  print("Choose 1, 2, or 3.")
+    if choice == "1":
+      add_session()
+    elif choice == "2":
+      show_summary()
+    elif choice == "3":
+      break
+    else:
+      print("Choose 1, 2, or 3.")
